@@ -1,0 +1,24 @@
+Phase 1: Threat Intel & Attribution
+Based on the AbuseIPDB data collected for this attacker, is this IP flagged as a known malicious hosting provider or a Tor exit node?
+
+Does the threat intelligence data point to an automated botnet sweep, or do the targeting metrics indicate a focused, manual intrusion attempt?
+
+Phase 2: Deep Log Forensic Analysis
+Analyze the raw_message field in the log. What specific error codes, sub-status flags, or authentication protocols were utilized during this compromise event?
+
+Given the timestamps provided in the telemetry data, what was the exact velocity (events per second) of the attack payload?
+
+Look at the username targeted in this alert. What level of domain privilege does this specific account typically hold in an enterprise environment?
+
+Phase 3: Lateral Movement & Blast Radius
+If this specific attack step was successful, what is the most likely next step the threat actor would take according to the MITRE ATT&CK matrix framework?
+
+What other critical network assets or sibling hostnames share a direct dependency line with this target server that could be at risk of lateral movement?
+
+Phase 4: Incident Response & Remediation
+Draft an immediate, tactical network containment strategy to isolate this target host without disrupting adjacent production workflows.
+
+What exact Windows Event IDs or Linux syslog strings should I query next in our central SIEM repository to confirm if the attacker gained a persistent foothold?
+
+Phase 5: State & Memory Validation
+Review our entire conversation context up to this point and summarize the complete forensic chain of custody into three punchy bullet points for a management ticket.
