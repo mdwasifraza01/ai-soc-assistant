@@ -25,7 +25,7 @@ An autonomous, blue-team intelligence layer designed to ingest raw SIEM telemetr
 ### 1. Clone the Architecture Source
 Run this command on any operating system to bring the codebase down locally:
 ```bash
-git clone [https://github.com/mdwasifraza01/ai-soc-assistant.git](https://github.com/mdwasifraza01/ai-soc-assistant.git)
+git clone https://github.com/mdwasifraza01/ai-soc-assistant.git
 cd ai-soc-assistant
 ```
 
